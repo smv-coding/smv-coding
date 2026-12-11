@@ -2,20 +2,20 @@
 <style>.t{font:13px sans-serif;fill:#24292f}.b{fill:#d0d7de}@media (prefers-color-scheme: dark){.t{fill:#e6edf3}.b{fill:#30363d}}</style>
 <text class="t" x="12" y="28">C++</text>
 <rect class="b" x="130" y="18" width="220" height="12" rx="6"/>
-<rect x="130" y="18" width="157.7" height="12" rx="6" fill="#f34b7d"/>
-<text class="t" x="360" y="28">71.7 %</text>
+<rect x="130" y="18" width="157.4" height="12" rx="6" fill="#f34b7d"/>
+<text class="t" x="360" y="28">71.6 %</text>
 <text class="t" x="12" y="58">Python</text>
 <rect class="b" x="130" y="48" width="220" height="12" rx="6"/>
-<rect x="130" y="48" width="46.2" height="12" rx="6" fill="#3572a5"/>
+<rect x="130" y="48" width="46.1" height="12" rx="6" fill="#3572a5"/>
 <text class="t" x="360" y="58">21.0 %</text>
 <text class="t" x="12" y="88">PHP</text>
 <rect class="b" x="130" y="78" width="220" height="12" rx="6"/>
-<rect x="130" y="78" width="7.7" height="12" rx="6" fill="#4f5d95"/>
-<text class="t" x="360" y="88">3.5 %</text>
+<rect x="130" y="78" width="7.9" height="12" rx="6" fill="#4f5d95"/>
+<text class="t" x="360" y="88">3.6 %</text>
 <text class="t" x="12" y="118">Java</text>
 <rect class="b" x="130" y="108" width="220" height="12" rx="6"/>
-<rect x="130" y="108" width="6.5" height="12" rx="6" fill="#b07219"/>
-<text class="t" x="360" y="118">2.9 %</text>
+<rect x="130" y="108" width="6.7" height="12" rx="6" fill="#b07219"/>
+<text class="t" x="360" y="118">3.0 %</text>
 <text class="t" x="12" y="148">JavaScript</text>
 <rect class="b" x="130" y="138" width="220" height="12" rx="6"/>
 <rect x="130" y="138" width="2.0" height="12" rx="6" fill="#f1e05a"/>
