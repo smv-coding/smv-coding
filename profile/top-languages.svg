@@ -10,7 +10,7 @@
 <text class="t" x="360" y="58">20.9 %</text>
 <text class="t" x="12" y="88">PHP</text>
 <rect class="b" x="130" y="78" width="220" height="12" rx="6"/>
-<rect x="130" y="78" width="8.6" height="12" rx="6" fill="#4f5d95"/>
+<rect x="130" y="78" width="8.7" height="12" rx="6" fill="#4f5d95"/>
 <text class="t" x="360" y="88">3.9 %</text>
 <text class="t" x="12" y="118">Java</text>
 <rect class="b" x="130" y="108" width="220" height="12" rx="6"/>
